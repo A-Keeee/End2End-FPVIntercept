@@ -80,9 +80,9 @@ gazebo:
     contact: -100.0
   runtime:
     ros_setup: /opt/ros/humble/setup.bash
-    ros_workspace: /home/ake/SJTU/graduation project/FPV-Intercept/install/setup.bash
+    ros_workspace: /home/ake/SJTU/graduation-project/FPV-Intercept/install/setup.bash
     px4_root: /home/ake/PX4-Autopilot
-    target_controller: /home/ake/SJTU/graduation project/FPV-Intercept/build/uav_target_sim/uav_target_sim
+    target_controller: /home/ake/SJTU/graduation-project/FPV-Intercept/build/uav_target_sim/uav_target_sim
 
 end_to_end:
   render:
